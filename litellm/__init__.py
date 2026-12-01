@@ -905,7 +905,6 @@ def _provider_model_sets() -> Mapping[str, set[str]]:  # mutable-ok: live provid
             "streamlake": streamlake_models,
             "resetdata": resetdata_models,
             "wally": wally_models,
-        "via": via_models,
             "via": via_models,
             "huawei_maas": huawei_maas_models,
             "zerogpu": zerogpu_models,
