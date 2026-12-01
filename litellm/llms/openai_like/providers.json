@@ -397,5 +397,13 @@
       "/v1/chat/completions",
       "/v1/completions"
     ]
+  },
+  "via": {
+    "base_url": "https://via-router.floot.app/_api/v1",
+    "api_key_env": "VIA_API_KEY",
+    "api_base_env": "VIA_API_BASE",
+    "provider_info": {
+      "supports_function_calling": true
+    }
   }
 }
